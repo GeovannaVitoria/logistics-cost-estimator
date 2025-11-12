@@ -1,0 +1,16 @@
+<h2>Calculadora de Custo de Transporte</h2>
+
+<label>Distância (km):</label>
+<input type="number" [(ngModel)]="distancia">
+
+<label>Carga (kg):</label>
+<input type="number" [(ngModel)]="carga">
+
+<label>Tarifa por km (R$):</label>
+<input type="number" [(ngModel)]="tarifa_km">
+
+<button (click)="calcularCusto()">Calcular</button>
+
+<div *ngIf="custo_total !== null">
+  <h3>Custo Total: R$ {{ custo_total }}</h3>
+</div>
